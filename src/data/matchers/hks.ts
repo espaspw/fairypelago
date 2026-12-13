@@ -202,7 +202,7 @@ export const hksIcons: IconMatcher[] = [
   { pattern: ['Rosaries (10)'], emoji: '' },
   { pattern: ['Shell Shards (10)'], emoji: '' },
   { pattern: ['Ruined Tool'], emoji: 'hks_ruinedtool' },
-  { pattern: [/Simple Key.*/], emoji: 'hks_simplykey' },
+  { pattern: [/Simple Key.*/], emoji: 'hks_simplekey' },
   { pattern: ["Architect's Melody"], emoji: 'hks_architectsmelody' },
   { pattern: ["Conductor's Melody"], emoji: 'hks_conductorsmelody' },
   { pattern: ["Vaultkeeper's Melody"], emoji: 'hks_vaultkeepersmelody' },
