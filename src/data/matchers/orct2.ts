@@ -82,11 +82,11 @@ export const orct2Icons: IconMatcher[] = [
   { pattern: ['Blizzard'], emoji: ':snowflake:' },
   {
     pattern: [
-      "$10,000",
-      "$5,000",
-      "$2,500",
-      "$1,000",
-      "$500",
+      '$10,000',
+      '$5,000',
+      '$2,500',
+      '$1,000',
+      '$500',
     ],
     emoji: 'rct2_money',
   },

@@ -275,7 +275,7 @@ export const hksIcons: IconMatcher[] = [
   { pattern: ['Diving Bell Key'], emoji: 'hks_divingbellkey' },
   { pattern: ['Everbloom'], emoji: 'hks_everbloom' },
   { pattern: ["Sprintmaster's Memento"], emoji: '' },
-  { pattern: ["Guardian's Memento"], emoji: ' },
+  { pattern: ["Guardian's Memento"], emoji: '' },
   { pattern: ["Hero's Memento"], emoji: '' },
   { pattern: ['Grey Memento'], emoji: '' },
   { pattern: ['Surface Memento'], emoji: '' },
@@ -297,7 +297,7 @@ export const hksIcons: IconMatcher[] = [
   { pattern: ['Flintstone'], emoji: '' },
   { pattern: ['Magnetite'], emoji: '' },
   { pattern: ['Farsight'], emoji: '' },
-  { pattern: ['Crawbell'], emoji: ' },
+  { pattern: ['Crawbell'], emoji: '' },
   {
     pattern: [
       'Bind',
