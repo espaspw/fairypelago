@@ -33,8 +33,10 @@ If __autojoin__ is enabled in guild settings, the bot will attempt to connect to
 - <img src="assets/archipelago-icons/Celeste/celeste.png" alt="Celeste (Open World)" width="19" > Celeste (Open World)
 - <img src="assets/archipelago-icons/Celeste/celeste.png" alt="Celeste Modded" width="19" > Celeste Modded
 - <img src="assets/archipelago-icons/SM64EX/sm64alt.png" alt="Super Mario 64" width="19" > Cursed Mario 64
+- 🧪 Elementipelago
 - <img src="assets/archipelago-icons/Half-Life 2/hl2.png" alt="Half-Life 2" width="19" > Half-Life 2
 - <img src="assets/archipelago-icons/Hollow Knight/hk.png" alt="Hollow Knight" width="19" > Hollow Knight
+- <img src="assets/archipelago-icons/Hollow Knight Silksong/hks.png" alt="Hollow Knight: Silksong" width="19" > Hollow Knight: Silksong
 - <img src="assets/archipelago-icons/Kingdom Hearts 2/kh2.png" alt="Kingdom Hearts 2" width="19" > Kingdom Hearts 2
 - <img src="assets/archipelago-icons/Kirby Super Star/kss.png" alt="Kirby Super Star" width="19" > Kirby Super Star
 - <img src="assets/archipelago-icons/Link&apos;s Awakening DX/ladx.png" alt="Link's Awakening DX" width="19" > Link's Awakening DX
@@ -55,6 +57,7 @@ If __autojoin__ is enabled in guild settings, the bot will attempt to connect to
 - <img src="assets/archipelago-icons/Pikmin/pikmin.png" alt="Pikmin" width="19" > Pikmin
 - <img src="assets/archipelago-icons/Pikmin 2/pikmin2.png" alt="Pikmin 2" width="19" > Pikmin 2
 - <img src="assets/archipelago-icons/Rabbit and Steel/ras.png" alt="Rabbit and Steel" width="19" > Rabbit and Steel
+- <img src="assets/archipelago-icons/Rabi-Ribi/rr.png" alt="Rabi-Ribi" width="19" > Rabi-Ribi
 - 🌱 Refunct
 - <img src="assets/archipelago-icons/Risk of Rain 2/ror2.png" alt="Risk of Rain 2" width="19" > Risk of Rain 2
 - <img src="assets/archipelago-icons/Ocarina of Time/oot_timetravel.png" alt="Ship of Harkinian" width="19" > Ship of Harkinian

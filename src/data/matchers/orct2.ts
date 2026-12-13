@@ -80,7 +80,16 @@ export const orct2Icons: IconMatcher[] = [
   { pattern: ['Thunderstorm'], emoji: ':thunder_cloud_rain:' },
   { pattern: ['Snowstorm'], emoji: ':cloud_snow:' },
   { pattern: ['Blizzard'], emoji: ':snowflake:' },
-  { pattern: [/$.*/], emoji: 'rct2_money' },
+  {
+    pattern: [
+      "$10,000",
+      "$5,000",
+      "$2,500",
+      "$1,000",
+      "$500",
+    ],
+    emoji: 'rct2_money',
+  },
   { pattern: [/.*Guests/], emoji: 'rct2_guests' },
   { pattern: ['Beauty Contest'], emoji: 'rct2_contest' },
   {

@@ -70,6 +70,7 @@ export const ttIcons: IconMatcher[] = [
   { pattern: [/.*Disguise/], emoji: 'tt_disguise' },
   { pattern: [/.*Jellybeans/], emoji: 'tt_jellybeans' },
   { pattern: [/.*Gag XP Bundle/], emoji: 'tt_gagxp' },
+  { pattern: ['Enable Jump'], emoji: 'tt_jump' },
   { pattern: ['Golf Putter'], emoji: 'tt_golfputter' },
   { pattern: ['Go-Kart'], emoji: 'tt_gokart' },
   {

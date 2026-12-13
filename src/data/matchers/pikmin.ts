@@ -35,4 +35,28 @@ export const pikminIcons: IconMatcher[] = [
   { pattern: ['Positron Generator'], emoji: 'pikmin_positrongenerator' },
   { pattern: ['Analog Computer'], emoji: 'pikmin_analogcomputer' },
   { pattern: ['UV Lamp'], emoji: 'pikmin_uvlamp' },
+  {
+    pattern: [
+      /.*Red Leaf Pikmin/,
+      /.*Red Bud Pikmin/,
+      /.*Red Flower Pikmin/,
+    ],
+    emoji: 'pikmin_redpikmin',
+  },
+  {
+    pattern: [
+      /.*Yellow Leaf Pikmin/,
+      /.*Yellow Bud Pikmin/,
+      /.*Yellow Flower Pikmin/,
+    ],
+    emoji: 'pikmin_yellowpikmin',
+  },
+  {
+    pattern: [
+      /.*Blue Leaf Pikmin/,
+      /.*Blue Bud Pikmin/,
+      /.*Blue Flower Pikmin/,
+    ],
+    emoji: 'pikmin_bluepikmin',
+  },
 ]
