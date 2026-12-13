@@ -11,8 +11,10 @@ import { celesteIcons } from './matchers/celeste.js'
 import { celestejamIcons } from './matchers/celestejam.js'
 import { csIcons } from './matchers/cs.js'
 import { csm64Icons } from './matchers/csm64.js'
+import { elementipelagoIcons } from './matchers/elementipelago.js'
 import { gooseIcons } from './matchers/goose.js'
 import { hkIcons } from './matchers/hk.js'
+import { hksIcons } from './matchers/hks.js'
 import { hl2Icons } from './matchers/hl2.js'
 import { kh2Icons } from './matchers/kh2.js'
 import { kssIcons } from './matchers/kss.js'
@@ -37,6 +39,7 @@ import { pikmin2Icons } from './matchers/pikmin2.js'
 import { rasIcons } from './matchers/ras.js'
 import { refunctIcons } from './matchers/refunct.js'
 import { ror2Icons } from './matchers/ror2.js'
+import { rrIcons } from './matchers/rr.js'
 import { sm64Icons } from './matchers/sm64.js'
 import { smoIcons } from './matchers/smo.js'
 import { smsIcons } from './matchers/sms.js'
@@ -74,8 +77,10 @@ export const gameIcons: GameIcons = {
   'Celeste (Open World)': 'celeste',
   'Celeste Modded': 'celeste',
   'Cursed Mario 64': 'sm64alt',
+  'Elementipelago': ':test_tube:',
   'Half-Life 2': 'hl2',
   'Hollow Knight': 'hk',
+  'Hollow Knight: Silksong': 'hks',
   'Kingdom Hearts 2': 'kh2',
   'Kirby Super Star': 'kss',
   "Link's Awakening DX": 'ladx',
@@ -96,6 +101,7 @@ export const gameIcons: GameIcons = {
   'Pikmin': 'pikmin',
   'Pikmin 2': 'pikmin2',
   'Rabbit and Steel': 'ras',
+  'Rabi-Ribi': 'rr',
   'Refunct': ':seedling:',
   'Risk of Rain 2': 'ror2',
   'Ship of Harkinian': 'oot_timetravel',
@@ -138,8 +144,10 @@ export const itemIcons: ItemIcons = {
   'Celeste (Open World)': celesteIcons,
   'Celeste Modded': celestejamIcons,
   'Cursed Mario 64': csm64Icons,
+  'Elementipelago': elementipelagoIcons,
   'Half-Life 2': hl2Icons,
   'Hollow Knight': hkIcons,
+  'Hollow Knight: Silksong': hksIcons,
   'Kingdom Hearts 2': kh2Icons,
   'Kirby Super Star': kssIcons,
   "Link's Awakening DX": ladxIcons,
@@ -161,6 +169,7 @@ export const itemIcons: ItemIcons = {
   'Refunct': refunctIcons,
   'Pikmin': pikminIcons,
   'Pikmin 2': pikmin2Icons,
+  'Rabi-Ribi': rrIcons,
   'Risk of Rain 2': ror2Icons,
   'Ship of Harkinian': ootSohIcons,
   'SM64: Spicy Mycena 64': spmy64Icons,
